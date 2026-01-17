@@ -1,0 +1,36 @@
+:root{
+    --color-a: #36151e;
+    --color-b: #593f62;
+    --color-c: #7b6d8d;
+    --color-d: #8499b1;
+    --color-e:a5c4d4;
+}
+
+
+
+body {
+    font-size: 18px;
+    margin: 0;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+
+nav  {
+    background-color: #36151E;
+    height: 3.25rem;
+    display: flex; 
+    align-items: center; 
+   justify-content: space-around;
+}
+nav a {
+    color: #abc4d4;
+    text-decoration: none;
+    color: var(--color-e);
+    
+}
+nav a:hover{
+    color: var(--color-c);
+  .content{
+    display: flex; 
+  } 
+}
